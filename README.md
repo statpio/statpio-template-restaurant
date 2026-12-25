@@ -16,7 +16,7 @@ Live preview: https://statpio.com/templates/restaurant/preview · Template page:
 
 ## Use it
 
-**On Statpio (free):** press the button above. The site goes live at your-name.onstatpio.com within seconds with the form working, and the Site content page lets you replace the demo texts and photos without touching the code.
+**On Statpio (free):** press the button above. The website is online at your-name.onstatpio.com within seconds with the form working, and on the Texts and photos page you put in your own, without touching the code.
 
 **Anywhere else:** download or clone this repository and upload the folder to any static host. Edit index.html in a text editor; the colours are the `--primary` and `--accent` variables at the top of styles.css.
 
@@ -28,4 +28,4 @@ Demo photos from Lorem Picsum (https://picsum.photos), Unsplash licence (free to
 
 MIT for the template's code (LICENSE). Fonts under the SIL Open Font License 1.1 (fonts/OFL.txt). Photos under the Unsplash licence.
 
-Made by [Statpio](https://statpio.com), static hosting with forms and analytics built in. More templates: https://statpio.com/templates
+Made by [Statpio](https://statpio.com): website hosting for AI-made and HTML websites, on your own domain, with a contact form that works. More templates: https://statpio.com/templates
